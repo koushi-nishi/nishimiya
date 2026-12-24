@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nishimiya Shoko | A Silent Voice Fan Site</title>
+  <meta name="description" content="An unofficial fan website for Nishimiya Shoko from A Silent Voice.">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Falling petals and hearts are added here by script.js -->
+  <div id="petals" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav glass">
+    <a href="#home" class="brand"><span>硝子</span> Shoko</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About Shoko</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#memories">Memories</a>
+      <a href="#anime">Anime</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="icons">
+      <button id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+      </button>
+      <a href="#home" aria-label="Home">
+        <svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M6 10v10h12V10"/></svg>
+      </a>
+      <button id="heartBtn" aria-label="Send hearts">
+        <svg viewBox="0 0 24 24"><path d="M12 20S3.5 14.8 3.5 8.8A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.5 2.4C20.500 14.8 12 20 12 20Z"/></svg>
+      </button>
+      <button id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Search panel ===== -->
+  <div id="searchPanel" class="search-panel glass" hidden>
+    <input id="searchInput" type="search" placeholder="Search: friendships, music, dreams..." aria-label="Search the site">
+    <ul id="searchResults"></ul>
+  </div>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">聲の形 · A Silent Voice</p>
+        <h1>NISHIMIYA<br>SHOKO</h1>
+        <p class="jp">西宮 硝子</p>
+        <p class="tagline">A gentle heart in a world full of voices.</p>
+        <div class="buttons">
+          <a class="btn" href="#about">Discover Her Story</a>
+          <a class="btn ghost" href="#gallery">Explore Gallery</a>
+        </div>
+      </div>
+            <figure class="hero-art reveal">
+        <img src="images/hero.png" alt="Nishimiya Shoko">
+      </figure>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about">
+      <h2 class="reveal">About Shoko <small>硝子について</small></h2>
+      <div class="profile glass reveal">
+        <figure class="slot portrait" data-label="Portrait: images/portrait.jpg">
+          <img src="images/portrait.jpg" alt="Portrait of Nishimiya Shoko">
+        </figure>
+        <div>
+          <dl>
+            <dt>Full name</dt><dd>Nishimiya Shoko</dd>
+            <dt>Japanese name</dt><dd lang="ja">西宮 硝子</dd>
+            <dt>Anime</dt><dd>A Silent Voice (Koe no Katachi)</dd>
+            <dt>Personality</dt><dd>Gentle, kind, caring, shy and thoughtful</dd>
+          </dl>
+          <p>Shoko is a deaf girl who reaches out to others with a notebook and sign language. After a painful time in elementary school, she meets Shoya Ishida again years later, and both slowly learn how to be understood.</p>
+          <ul class="chips"><li>Empathetic</li><li>Patient</li><li>Emotional</li><li>Supportive</li></ul>
+        </div>
+      </div>
+
+      <!-- Character detail cards -->
+      <div class="cards">
+        <article class="card reveal"><span>🌸</span><h3>Personality</h3><p>Soft-spoken and considerate. She often puts other people's feelings first, sometimes at the cost of her own.</p></article>
+        <article class="card reveal"><span>🎒</span><h3>Childhood</h3><p>She transferred into a new class hoping to make friends, but was met with bullying and misunderstanding.</p></article>
+        <article class="card reveal"><span>🤝</span><h3>Friendships</h3><p>Her sister Yuzuru, Shoya, Sahara and others become part of a circle that is imperfect but real.</p></article>
+        <article class="card reveal"><span>✂️</span><h3>Dreams</h3><p>In the manga, she sets her sights on becoming a hairstylist and building a future of her own.</p></article>
+        <article class="card reveal"><span>🦋</span><h3>Character Development</h3><p>She moves from apologising for existing toward saying what she wants and accepting that she matters.</p></article>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section id="gallery">
+      <h2 class="reveal">Gallery <small>ギャラリー</small></h2>
+      <div class="filters reveal">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="anime">Anime Moments</button>
+        <button data-filter="manga">Manga Illustrations</button>
+        <button data-filter="wallpaper">Beautiful Wallpapers</button>
+        <button data-filter="sakura">Cherry Blossom Moments</button>
+        <button data-filter="memory">Emotional Memories</button>
+      </div>
+      <!-- Tiles are generated from the list at the top of script.js -->
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <!-- ===== Memories ===== -->
+    <section id="memories">
+      <h2 class="reveal">Memories <small>思い出</small></h2>
+      <ol class="timeline">
+        <li class="glass reveal"><h3>The notebook</h3><p>Her first hello to her new classmates is written on a page, an open invitation to talk.</p></li>
+        <li class="glass reveal"><h3>Meeting again</h3><p>Years later, Shoya returns her notebook and greets her in sign language.</p></li>
+        <li class="glass reveal"><h3>Feeding the koi</h3><p>Quiet afternoons by the bridge give their friendship room to grow.</p></li>
+        <li class="glass reveal"><h3>Fireworks and after</h3><p>A turning point that leads both of them to choose honesty, and to keep living and trying.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===== Anime ===== -->
+    <section id="anime">
+      <h2 class="reveal">The Anime <small>映画</small></h2>
+      <div class="glass film reveal">
+        <p><strong>A Silent Voice (聲の形)</strong> is a 2016 animated film from Kyoto Animation, directed by Naoko Yamada and adapted from the manga by Yoshitoki Oima. Kensuke Ushio composed its score.</p>
+        <p>It is a story about regret, forgiveness and the effort it takes to truly hear one another.</p>
+      </div>
+    </section>
+
+    <!-- ===== Music ===== -->
+    <section id="music">
+      <h2 class="reveal">Music <small>音楽</small></h2>
+      <div class="player glass reveal">
+        <div class="disc" id="disc">♪</div>
+        <h3 id="songTitle">Your Song Title</h3>
+        <p id="songArtist">Artist Name</p>
+        <!-- Put your own legally obtained file at audio/song.mp3 -->
+        <audio id="audio" src="audio/song.mp3" preload="metadata"></audio>
+        <input id="progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Song progress">
+        <div class="times"><span id="current">0:00</span><span id="duration">0:00</span></div>
+        <button id="play" class="btn" aria-label="Play">▶ Play</button>
+        <label class="volume">Volume <input id="volume" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+        <label class="file">Choose an audio file<input id="file" type="file" accept="audio/*" hidden></label>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+
+    <!-- ===== Why special ===== -->
+    <section id="special" class="special">
+      <h2 class="reveal">Why Nishimiya Shoko is Special</h2>
+      <div class="cards">
+        <article class="card reveal"><span>💗</span><h3>Kindness</h3><p>She keeps offering warmth, even to people who have not yet learned how to return it.</p></article>
+        <article class="card reveal"><span>🕊️</span><h3>Courage</h3><p>Trying again to connect, after being hurt, is one of the bravest things she does.</p></article>
+        <article class="card reveal"><span>🌷</span><h3>Personality</h3><p>Her shy smile hides deep feelings, loyalty and a strong will.</p></article>
+        <article class="card reveal"><span>✨</span><h3>Growth</h3><p>She learns that being cared for is not being a burden.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer / Contact ===== -->
+  <footer id="contact">
+    <figure class="slot footer-art" data-label="images/sakura-1.jpg">
+      <img src="images/sakura-1.jpg" alt="Nishimiya Shoko artwork">
+    </figure>
+    <h2>Contact <small>連絡</small></h2>
+    <!-- Change this to your own email address -->
+    <p><a href="mailto:your-email@example.com">your-email@example.com</a></p>
+    <!-- Instagram is set; replace each # with your other profile links -->
+    <div class="social">
+      <a href="https://www.instagram.com/koushi._nishi/" target="_blank" rel="noopener" aria-label="Instagram: koushi._nishi">IG</a>
+      <a href="#" aria-label="X">X</a>
+      <a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Discord">DC</a>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#home">Home</a><a href="#about">About Shoko</a><a href="#gallery">Gallery</a><a href="#memories">Memories</a><a href="#anime">Anime</a><a href="#music">Music</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="disclaimer">This is an unofficial fan-made website dedicated to Nishimiya Shoko and A Silent Voice. All original characters and related artwork belong to their respective creators and copyright holders.</p>
+    <p class="love">i love you nishimiya <span aria-hidden="true">♥</span><br>from koushik</p>
+    <p><a href="https://www.instagram.com/koushi._nishi/" target="_blank" rel="noopener">Instagram: @koushi._nishi</a></p>
+  </footer>
+
+  <!-- ===== Lightbox ===== -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button id="close" aria-label="Close">×</button>
+    <button id="prev" aria-label="Previous">‹</button>
+    <figure id="lightboxContent"></figure>
+    <button id="next" aria-label="Next">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
